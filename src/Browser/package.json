@@ -1,0 +1,27 @@
+{
+	"name": "any-menu-browser",
+	"version": "1.2.4",
+	"description": "Powerful input method assistant / editor assistant. Support custom templates, dictionaries and scripts.",
+	"author": "LincZero",
+	"authorUrl": "https://github.com/LincZero",
+	"license": "GNU Affero General Public License v3.0",
+	"main": "main.js",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build"
+	},
+	"keywords": [],
+	"devDependencies": {
+		"tslib": "^2.8.1",
+		"vite": "^8.1.0"
+	},
+	"dependencies": {
+		"prosemirror-example-setup": "^1.2.3",
+		"prosemirror-markdown": "^1.13.6",
+		"prosemirror-model": "^1.25.11",
+		"prosemirror-schema-basic": "^1.2.4",
+		"prosemirror-schema-list": "^1.5.1",
+		"prosemirror-state": "^1.4.4",
+		"prosemirror-view": "^1.42.3"
+	}
+}

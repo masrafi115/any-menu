@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "src/Tauri"
+		},
+		{
+			"path": "src/CoreSource"
+		}
+	],
+	"settings": {
+		"commentTranslate.hover.enabled": false
+	}
+}
