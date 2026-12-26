@@ -73,7 +73,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [ubuntu-latest] 版本需要要把 api/window 部分对应功能加上
+        platform: [ubuntu-latest] # 版本需要要把 api/window 部分对应功能加上
 
     runs-on: ${{ matrix.platform }}
     
