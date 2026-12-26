@@ -65,10 +65,8 @@ jobs:
       with:
         name: browser-any-menu
         path: |
-          dist-pinyin/main.js
+          dist/*
           manifest.json
-          main.js
-          styles.css
   build-tauri:
     strategy:
       fail-fast: false
