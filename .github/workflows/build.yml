@@ -59,12 +59,21 @@ jobs:
         pnpm install --frozen-lockfile
         pnpm prebuild
         pnpm browser:build
-
+    - name: upload build artifact
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: browser-any-menu
+        path: |
+          dist-pinyin/main.js
+          manifest.json
+          main.js
+          styles.css
   build-tauri:
     strategy:
       fail-fast: false
       matrix:
-        platform: [windows-latest] # ubuntu-latest 版本需要要把 api/window 部分对应功能加上
+        platform: [ubuntu-latest] 版本需要要把 api/window 部分对应功能加上
 
     runs-on: ${{ matrix.platform }}
     
